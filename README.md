@@ -76,8 +76,8 @@ The `.pt` files are trained on public datasets in the original project repos (Lu
 ### 1. Clone the repo
 
 ```bash
-git clone <your-repo-url> "MedXAI Hub"
-cd "MedXAI Hub"
+git clone https://github.com/nawaz127/-MedXAI-Hub-.git
+cd "MedXAI-Hub"
 ```
 
 ### 2. Create and activate environment (example with conda)
