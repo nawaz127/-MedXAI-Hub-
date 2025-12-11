@@ -1,0 +1,4 @@
+# Ignore model weights
+models_checkpoints/
+*.pt
+*.pth

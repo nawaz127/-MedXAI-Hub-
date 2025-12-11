@@ -1,0 +1,56 @@
+timestamp,user_id,modality,model_name,level,pred_class,confidence
+2025-12-10T19:40:41.084899,demo_user,lung_ct,ResViT,,Malignant,0.9999901056289673
+2025-12-10T19:40:55.178736,demo_user,lung_ct,ResNet50,,Malignant,0.9999337196350098
+2025-12-10T19:41:07.472862,demo_user,lung_ct,ResNet50,,Benign,0.9970867037773132
+2025-12-10T19:41:23.695324,demo_user,lung_ct,ResNet50,,Normal,0.9999996423721313
+2025-12-10T19:41:53.813842,demo_user,brain_mri,ResNet50,,brain_glioma,0.850080668926239
+2025-12-10T19:42:10.734017,demo_user,brain_mri,ResViT,,brain_glioma,0.9999761581420898
+2025-12-10T19:42:25.708582,demo_user,brain_mri,ResViT,,brain_glioma,0.9999943971633911
+2025-12-10T19:42:38.715067,demo_user,brain_mri,ResViT,,brain_menin,0.9999446868896484
+2025-12-10T19:42:55.106005,demo_user,brain_mri,ResViT,,brain_tumor,0.9999971389770508
+2025-12-10T19:43:24.081233,demo_user,skinbench,SkinBench_L1,L1,Abnormal,1.0
+2025-12-10T19:43:24.084235,demo_user,skinbench,SkinBench_L2,L2,Acne,0.9979315996170044
+2025-12-10T19:44:04.344941,demo_user,skinbench,SkinBench_L1,L1,Abnormal,1.0
+2025-12-10T19:44:04.347939,demo_user,skinbench,SkinBench_L2,L2,Bacterial/Impetigo,0.9999592304229736
+2025-12-10T19:44:48.171913,demo_user,skinbench,SkinBench_L1,L1,Abnormal,0.9998193383216858
+2025-12-10T19:44:48.174912,demo_user,skinbench,SkinBench_L2,L2,Pox,0.9999727010726929
+2025-12-10T19:44:48.176912,demo_user,skinbench,SkinBench_L3,L3,Monkeypox,0.9992924928665161
+2025-12-11T04:58:02.691256,demo_user,skinbench,SkinBench_L1,L1,Abnormal,0.9998193383216858
+2025-12-11T04:58:02.692256,demo_user,skinbench,SkinBench_L2,L2,Pox,0.9999727010726929
+2025-12-11T04:58:02.692256,demo_user,skinbench,SkinBench_L3,L3,Monkeypox,0.9992924928665161
+2025-12-11T04:59:02.418591,demo_user,lung_ct,ResViT,,Malignant,0.9996769428253174
+2025-12-11T04:59:43.906486,demo_user,brain_mri,ResViT,,brain_tumor,1.0
+2025-12-11T05:00:03.285706,demo_user,brain_mri,ResViT,,brain_tumor,0.9999885559082031
+2025-12-11T05:00:25.266332,demo_user,brain_mri,ResViT,,brain_tumor,1.0
+2025-12-11T05:01:14.443270,demo_user,brain_mri,ResViT,,brain_tumor,0.9998310804367065
+2025-12-11T05:04:36.192810,demo_user,lung_ct,ResViT,,Malignant,0.9999970197677612
+2025-12-11T05:05:23.589233,demo_user,lung_ct,ViT-B/16,,Malignant,0.6520745754241943
+2025-12-11T05:05:34.585221,demo_user,lung_ct,ResViT,,Malignant,0.9999970197677612
+2025-12-11T05:05:38.587323,demo_user,lung_ct,ResViT,,Malignant,0.9999970197677612
+2025-12-11T05:05:42.127555,demo_user,lung_ct,ViT-B/16,,Malignant,0.6520745754241943
+2025-12-11T05:05:52.608244,demo_user,lung_ct,ResNet50,,Malignant,0.9995356798171997
+2025-12-11T05:06:12.560065,demo_user,lung_ct,ResViT,,Malignant,0.9999970197677612
+2025-12-11T05:06:52.028293,demo_user,skinbench,SkinBench_L1,L1,Abnormal,0.9999998807907104
+2025-12-11T05:06:52.030880,demo_user,skinbench,SkinBench_L2,L2,Scabies,0.999993085861206
+2025-12-11T05:07:12.788277,demo_user,skinbench,SkinBench_L1,L1,Abnormal,0.9999996423721313
+2025-12-11T05:07:12.790316,demo_user,skinbench,SkinBench_L2,L2,Scabies,0.9999978542327881
+2025-12-11T05:09:50.424365,demo_user,skinbench,SkinBench_L1,L1,Abnormal,1.0
+2025-12-11T05:09:50.424365,demo_user,skinbench,SkinBench_L2,L2,Eczema,0.9999980926513672
+2025-12-11T05:09:50.424365,demo_user,skinbench,SkinBench_L3,L3,Seborrhoeic Dermatitis,0.9997803568840027
+2025-12-11T05:23:02.960761,demo_user,skinbench,SkinBench_L1,L1,Abnormal,1.0
+2025-12-11T05:23:02.962586,demo_user,skinbench,SkinBench_L2,L2,Eczema,0.9999895095825195
+2025-12-11T05:23:02.964721,demo_user,skinbench,SkinBench_L3,L3,Seborrhoeic Dermatitis,0.9997065663337708
+2025-12-11T05:25:07.506279,demo_user,skinbench,SkinBench_L1,L1,Abnormal,0.9999998807907104
+2025-12-11T05:25:07.508279,demo_user,skinbench,SkinBench_L2,L2,Eczema,0.9999858140945435
+2025-12-11T05:25:07.510279,demo_user,skinbench,SkinBench_L3,L3,Atopic Dermatitis,0.9996333122253418
+2025-12-11T05:33:28.441488,demo_user,skinbench,SkinBench_L1,L1,Abnormal,1.0
+2025-12-11T05:33:28.452183,demo_user,skinbench,SkinBench_L2,L2,Eczema,0.9998726844787598
+2025-12-11T05:33:28.457181,demo_user,skinbench,SkinBench_L3,L3,Atopic Dermatitis,0.9991874098777771
+2025-12-11T05:34:08.048696,demo_user,skinbench,SkinBench_L1,L1,Abnormal,1.0
+2025-12-11T05:34:08.048696,demo_user,skinbench,SkinBench_L2,L2,Acne,0.9999140501022339
+2025-12-11T05:35:16.491083,demo_user,skinbench,SkinBench_L1,L1,Abnormal,0.9999998807907104
+2025-12-11T05:35:16.491083,demo_user,skinbench,SkinBench_L2,L2,Pox,0.9999754428863525
+2025-12-11T05:35:16.491083,demo_user,skinbench,SkinBench_L3,L3,Chickenpox,0.9977772831916809
+2025-12-11T05:35:42.879993,demo_user,skinbench,SkinBench_L1,L1,Abnormal,0.9999998807907104
+2025-12-11T05:35:42.882993,demo_user,skinbench,SkinBench_L2,L2,Pox,0.9999754428863525
+2025-12-11T05:35:42.886992,demo_user,skinbench,SkinBench_L3,L3,Chickenpox,0.9977772831916809
